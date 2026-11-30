@@ -1,0 +1,25 @@
+﻿// Блок 1: личные данные
+string myName = "Джабборов Абдусамад";
+string groupName = "ИСП-254";
+int courseNumber = 2;
+bool isBudget = true;
+
+// Блок 2: успеваемость
+double grade1 = 5.0;
+double grade2 = 4.0;
+double grade3 = 5.0;
+double averageGrade = (grade1 + grade2 + grade3) / 3.0; // средний балл по трём предметам
+
+// Константа: стоимость одного семестра (условная)
+const double SemesterCost = 150000.0;
+
+// Красивый вывод
+Console.WriteLine();
+Console.WriteLine("======== ВИЗИТКА СТУДЕНТА ========");
+Console.WriteLine($"Имя: {myName}");
+Console.WriteLine($"Группа: {groupName}, курс: {courseNumber}");
+Console.WriteLine($"Средний балл: {averageGrade:F2}");
+Console.WriteLine($"Бюджетное обучение: {isBudget}");
+Console.WriteLine($"Стоимость семестра: {SemesterCost:N0} руб.");
+Console.WriteLine("=========");
+Console.WriteLine();
