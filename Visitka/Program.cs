@@ -23,3 +23,16 @@ Console.WriteLine($"Бюджетное обучение: {isBudget}");
 Console.WriteLine($"Стоимость семестра: {SemesterCost:N0} руб.");
 Console.WriteLine("=========");
 Console.WriteLine();
+
+// task 1
+int scholarship = 4500;          // стипендия
+int food = 2500;                 // еда
+int transport = 800;             // проезд
+int monthlyExpenses = food + transport;
+
+int leftThisMonth = scholarship - monthlyExpenses;
+const int MonthsInSemester = 4;
+int leftForSemester = leftThisMonth * MonthsInSemester;
+
+Console.WriteLine($"\nОстаток за месяц: {leftThisMonth} руб.");
+Console.WriteLine($"За семестр ({MonthsInSemester} мес.): {leftForSemester} руб.");
