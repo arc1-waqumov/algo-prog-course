@@ -48,3 +48,11 @@ double fahrenheit = celsius * F_FACTOR + F_ADD;
 double kelvin = celsius + K_OFFSET;
 
 Console.WriteLine($"{celsius}°C = {fahrenheit}°F = {kelvin}K");
+// task 3
+int totalMinutes = 500;
+int minutesPerLesson = 45;
+
+int fullLessons = totalMinutes / minutesPerLesson;   // 11
+int remainder = totalMinutes % minutesPerLesson;     // 35
+
+Console.WriteLine($"{totalMinutes} минут = {fullLessons} полных занятий + {remainder} минут.");
