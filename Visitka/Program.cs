@@ -36,3 +36,15 @@ int leftForSemester = leftThisMonth * MonthsInSemester;
 
 Console.WriteLine($"\nОстаток за месяц: {leftThisMonth} руб.");
 Console.WriteLine($"За семестр ({MonthsInSemester} мес.): {leftForSemester} руб.");
+
+// task 2
+double celsius = 23.5;
+
+const double F_FACTOR = 9.0 / 5.0;   // множитель для перевода в °F
+const double F_ADD = 32.0;
+const double K_OFFSET = 273.15;      // для перевода в K
+
+double fahrenheit = celsius * F_FACTOR + F_ADD;
+double kelvin = celsius + K_OFFSET;
+
+Console.WriteLine($"{celsius}°C = {fahrenheit}°F = {kelvin}K");
